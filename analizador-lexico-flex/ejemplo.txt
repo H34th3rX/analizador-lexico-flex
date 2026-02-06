@@ -1,0 +1,65 @@
+// Programa de cálculo de estadísticas
+int total;
+int contador;
+int numero;
+float promedio;
+float maximo;
+float minimo;
+
+// Inicializar variables
+total = 0;
+contador = 0;
+maximo = 0.0;
+minimo = 999.9;
+
+// Bucle para procesar números
+while (contador < 20) {
+    numero = contador * 2;
+    total = total + numero;
+    contador = contador + 1;
+    
+    // Calcular estadísticas
+    if (numero > maximo) {
+        maximo = numero;
+    }
+    
+    if (numero < minimo) {
+        minimo = numero;
+    }
+    
+    // Imprimir progreso
+    if (contador % 5 == 0) {
+        print(contador);
+        print(total);
+    }
+}
+
+// Calcular promedio
+promedio = total / contador;
+
+// Mostrar resultados finales
+if (promedio > 15.0 && promedio < 25.0) {
+    print(promedio);
+    print(maximo);
+    print(minimo);
+} else {
+    print(total);
+}
+
+// Bucle for adicional
+for (contador = 0; contador < 10; contador = contador + 1) {
+    numero = contador * contador;
+    
+    if (numero >= 25 && numero <= 81) {
+        total = total + numero;
+    } else {
+        total = total - 1;
+    }
+}
+
+// Validación final
+if (total != 0 || promedio > 0.0) {
+    if (!(total < 0)) {
+        return total;
+    }
+}

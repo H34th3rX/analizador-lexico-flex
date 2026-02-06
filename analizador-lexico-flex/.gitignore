@@ -1,0 +1,34 @@
+# Archivos generados por FLEX
+lex.yy.c
+lexer
+
+# Archivos objeto
+*.o
+*.out
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de log
+*.log
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
